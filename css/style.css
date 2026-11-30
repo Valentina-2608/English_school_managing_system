@@ -1420,7 +1420,8 @@ margin-bottom: 10px;}
     height: 630px;
     background-color: white;
     display: flex;
-    flex-direction: row;
+    flex-direction:column;
+    justify-content: space-around;
 }
 
 .block_lessons_caption{
@@ -1447,4 +1448,36 @@ margin-bottom: 10px;}
 
 .day:last-child{
     border:none;
+}
+
+
+
+.lesson_time{
+    width:100%;
+    height:70px;
+    background-color:lightgrey;
+    color:black;
+    display: flex;
+    flex-direction: column;
+    font-size: 18px;
+}
+
+.time_start{
+    width:100%;
+    height:35px;
+    color:black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.time_end{
+    width:100%;
+    height:35px;
+    color:black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
 }
