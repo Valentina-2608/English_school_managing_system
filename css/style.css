@@ -1399,6 +1399,8 @@ margin-bottom: 10px;}
     background-color: blue;
     border-top-right-radius: 10px;
     border-bottom-right-radius: 10px;
+    display: flex;
+    flex-direction: column;
 }
 
 .block_time_caption{
