@@ -1434,3 +1434,17 @@ margin-bottom: 10px;}
     font-size: 20px;
     border-top-right-radius: 10px;
 }
+
+.day{
+    width:20%;
+    height:50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    border-right: 1px dotted white;
+}
+
+.day:last-child{
+    border:none;
+}
