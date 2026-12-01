@@ -1425,7 +1425,7 @@ margin-bottom: 10px;}
 
 .lesson_cards{
     width:100%;
-    height:750px;
+    height:800px;
     display: flex;
     flex-direction: row;
     background-color: coral;
@@ -1435,7 +1435,7 @@ margin-bottom: 10px;}
 
 .day_1{
     width:18%;
-    height:730px;
+    height:780px;
     background-color: darkgoldenrod;
     display: flex;
     flex-direction: column;
