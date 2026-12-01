@@ -1413,7 +1413,7 @@ margin-bottom: 10px;}
     justify-content: center;
     align-items: center;
     font-size: 20px;
-    border-top-right-radius: 10px;
+    border-top-left-radius: 10px;
 }
 
 .day{
@@ -1429,8 +1429,6 @@ margin-bottom: 10px;}
 .day:last-child{
     border:none;
 }
-
-
 
 
 
