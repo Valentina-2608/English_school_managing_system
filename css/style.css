@@ -1428,7 +1428,6 @@ margin-bottom: 10px;}
     height:800px;
     display: flex;
     flex-direction: row;
-    background-color: coral;
     justify-content: space-around;
     align-items: center;
 }
@@ -1436,7 +1435,6 @@ margin-bottom: 10px;}
 .day_1{
     width:18%;
     height:780px;
-    background-color: darkgoldenrod;
     display: flex;
     flex-direction: column;
     justify-content: space-around;
@@ -1445,17 +1443,17 @@ margin-bottom: 10px;}
 .time_block{
     width:100%;
     height:80px;
-    background-color:green;
     display: flex;
     flex-direction: column;
     justify-content: space-around;
+    border:1px solid darkgray;
     border-radius: 8px;
 }
 
 .lesson_time{
     width:100%;
     height:25px;
-    background-color: darkkhaki;
+    background-color:lightgrey;
     display: flex;
     justify-content: center;
     align-items: center;
