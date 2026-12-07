@@ -136,7 +136,13 @@ let form_schedule = document.getElementById('form_schedule');
 
 form_schedule.addEventListener('submit', (e) => {
   e.preventDefault();
-  var englishCourse = document.getElementById('english_course').value;
+
+    const courseSelect = document.getElementById('english_course');
+
+    const englishCourse = courseSelect.value;
+
+    const englishCourseName =
+        courseSelect.options[courseSelect.selectedIndex].text;
   var englishTeacher = document.getElementById('english_teacher').value;
   var lessonDate = document.getElementById('lesson_date').value;
   var startLesson = document.getElementById('start_lesson').value;
@@ -144,7 +150,8 @@ form_schedule.addEventListener('submit', (e) => {
   
   const dbRef = collection(db, 'Schedule')
     const data = {
-        english_course: englishCourse,
+        english_course_id: englishCourse,
+        english_course:englishCourseName,
         english_teacher: englishTeacher,
         lesson_date: lessonDate,
         start_lesson: startLesson,
